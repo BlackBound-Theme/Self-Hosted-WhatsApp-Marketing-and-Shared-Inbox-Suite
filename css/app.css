@@ -1,0 +1,126 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+
+:root {
+    --bg-deep-black: #050505;
+    --surface-dark: #0A0A0A;
+    --surface-light: #111111;
+    --accent-neon: #25D366;
+    --accent-hover: #1EBE5A;
+    --text-primary: #FFFFFF;
+    --text-muted: #888888;
+    --border-glass: rgba(255, 255, 255, 0.05);
+}
+
+body {
+    background-color: var(--bg-deep-black);
+    color: var(--text-primary);
+    font-family: 'Inter', sans-serif;
+    overflow-x: hidden;
+}
+
+/* Glassmorphism Utilities */
+.glass-panel {
+    background: rgba(10, 10, 10, 0.6);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border: 1px solid var(--border-glass);
+}
+
+.glass-nav {
+    background: rgba(5, 5, 5, 0.8);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    border-bottom: 1px solid var(--border-glass);
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+}
+::-webkit-scrollbar-track {
+    background: transparent;
+}
+::-webkit-scrollbar-thumb {
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+    background: rgba(255, 255, 255, 0.2);
+}
+
+/* Chat Bubbles */
+.chat-bubble--received {
+    background-color: var(--surface-light);
+    border: 1px solid var(--border-glass);
+    border-top-left-radius: 4px;
+}
+
+.chat-bubble--sent {
+    background-color: rgba(37, 211, 102, 0.1);
+    border: 1px solid rgba(37, 211, 102, 0.2);
+    color: var(--accent-neon);
+    border-top-right-radius: 4px;
+}
+
+/* Buttons */
+.btn-primary {
+    background: linear-gradient(135deg, var(--accent-neon), var(--accent-hover));
+    color: var(--bg-deep-black);
+    font-weight: 600;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 15px rgba(37, 211, 102, 0.2);
+}
+
+.btn-primary:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 6px 20px rgba(37, 211, 102, 0.3);
+}
+
+.btn-glass {
+    background: rgba(255, 255, 255, 0.03);
+    border: 1px solid var(--border-glass);
+    transition: all 0.3s ease;
+}
+
+.btn-glass:hover {
+    background: rgba(255, 255, 255, 0.08);
+}
+
+/* Input Fields */
+.input-glass {
+    background: rgba(255, 255, 255, 0.02);
+    border: 1px solid var(--border-glass);
+    color: white;
+    transition: all 0.3s ease;
+}
+
+.input-glass:focus {
+    outline: none;
+    border-color: rgba(37, 211, 102, 0.5);
+    background: rgba(255, 255, 255, 0.04);
+}
+
+/* Sidebar Item Hover */
+.sidebar-item {
+    transition: all 0.2s ease;
+}
+.sidebar-item:hover, .sidebar-item.active {
+    background: rgba(255, 255, 255, 0.05);
+    border-left: 2px solid var(--accent-neon);
+}
+
+/* Animations */
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(5px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.animate-fade-in {
+    animation: fadeIn 0.4s ease forwards;
+}
+
+/* Glow Effect */
+.glow-accent {
+    box-shadow: 0 0 40px rgba(37, 211, 102, 0.1);
+}
