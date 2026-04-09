@@ -1,1 +1,1 @@
-# Self-Hosted-WhatsApp-Marketing-and-Shared-Inbox-Suite
+"This is a demo. Buy the full version on Codester [https://www.codester.com/blackbound/]."
